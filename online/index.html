@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Online Book Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #f8f5f0;
+            color: #222;
+        }
+        header {
+            background-color: #2c1e16;
+            color: white;
+            padding: 25px;
+           text-align: center;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #e7c799;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 16px;
+        }
+        nav a:hover {
+            color: #f4c27a;
+        }
+        .hero {
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 8%;
+            background: linear-gradient(120deg, #f8e8d0, #fffaf3);
+        }
+        .hero-text {
+            width: 50%;
+        }
+        .hero-text h1 {
+            font-size: 55px;
+            line-height: 1.1;
+            color: #412d21;
+            margin-bottom: 20px;
+        }
+        .hero-text p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #8b5e3c;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #5f3d27;
+        }
+        .hero img {
+            width: 400px;
+            max-width: 45%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .section-title {
+            text-align: center;
+            padding: 50px 20px 25px;
+        }
+        .section-title h2 {
+            font-size: 35px;
+            color: #2c1e16;
+        }
+        .section-title p {
+            color: #777;
+            margin-top: 10px;
+        }
+        .books {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            padding: 20px 8% 60px;
+        }
+        .book-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }   
+        .book-card a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .book-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+        .book-info {
+            padding: 18px;
+        }
+        .book-info h3 {
+            color: #2c1e16;
+            margin-bottom: 8px;
+        }
+        .book-info p {
+            color: #777;
+            margin-bottom: 10px;
+        }
+        .price {
+            color: #8b5e3c;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px 8% 60px;
+        }
+        .category {
+            background-color: white;
+            padding: 18px 35px;
+            border-radius: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            color: #5f3d27;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .category:hover {
+            background-color: #8b5e3c;
+            color: white;
+        }
+        footer {
+            background-color: #2c1e16;
+            color: white;
+            padding: 45px 8% 20px;
+        }
+       .copyright {
+            text-align: center;
+            color: #aaa;
+        }
+    </style>
+</head>
+  <body>
+    <header>
+        <div class="logo">📚 BookNest</div>
+        <br>
+       <nav>
+            <a href="#">Home</a>
+            <a href="categories">Categories</a>
+            <a href="about">About</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Discover Your Next Great Book</h1>
+            <p>Explore thousands of amazing books, discover new authors,
+                and find stories that inspire, educate and entertain you. </p>
+            <a href="#" class="btn">Explore Books</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=600&q=80"
+             alt="Books">
+    </section>
+    <div class="section-title" id="books">
+        <h2>Featured Books</h2>
+        <p>Discover some of our most popular books</p>
+    </div>
+    <section class="books">
+        <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=500&q=80"
+                     alt="The Great Gatsby">
+                <div class="book-info">
+                    <h3>The Great Gatsby</h3>
+                    <p>Fiction • Classic</p>
+                    <div class="price">$12.99</div>
+                </div>
+            </a>
+        </div>
+        <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?auto=format&fit=crop&w=500&q=80"
+                     alt="Atomic Habits">
+                <div class="book-info">
+                    <h3>Atomic Habits</h3>
+                    <p>Self Improvement</p>
+                    <div class="price">$15.99</div>
+                </div>
+            </a>
+        </div>
+        <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=500&q=80"
+                     alt="Rich Dad Poor Dad">
+                <div class="book-info">
+                    <h3>Rich Dad Poor Dad</h3>
+                    <p>Business • Finance</p>
+                    <div class="price">$16.99</div>
+                </div>
+            </a>
+        </div>
+        <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=500&q=80"
+                     alt="The Alchemist">
+                <div class="book-info">
+                    <h3>The Alchemist</h3>
+                    <p>Adventure • Fiction</p>
+                    <div class="price">$13.99</div>
+                </div>
+            </a>
+        </div>
+    </section>
+    <div class="section-title" id="categories">
+        <h2>Browse Categories</h2>
+        <p>Find books according to your interests</p>
+    </div>
+    <section class="categories">
+        <a href="#" class="category">Fiction</a>
+        <a href="#" class="category">Business</a>
+        <a href="#" class="category">Self Improvement</a>
+        <a href="#" class="category">Science</a>
+        <a href="#" class="category">Romance</a>
+        <a href="#" class="category">Mystery</a>
+    </section>
+    <footer id="about">
+        <div class="copyright">
+            
+        <p>
+            Your Online Book Store
+        </p>
+           
+        <br>
+
+            © 2026 BookNest. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>
